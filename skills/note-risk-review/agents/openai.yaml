@@ -1,0 +1,7 @@
+interface:
+  display_name: "Note Risk Review"
+  short_description: "note公開前のリスク表現を点検"
+  default_prompt: "Use $note-risk-review to check this note draft for public disclosure and criticism risks."
+
+policy:
+  allow_implicit_invocation: true

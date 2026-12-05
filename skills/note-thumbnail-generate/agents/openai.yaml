@@ -1,0 +1,7 @@
+interface:
+  display_name: "Note Thumbnail Generate"
+  short_description: "note用サムネ画像を生成して保存"
+  default_prompt: "Use $note-thumbnail-generate to generate and save a thumbnail image for this note draft."
+
+policy:
+  allow_implicit_invocation: true

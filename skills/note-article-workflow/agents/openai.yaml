@@ -1,0 +1,7 @@
+interface:
+  display_name: "Note Article Workflow"
+  short_description: "note記事編集の一連の流れを実行"
+  default_prompt: "Use $note-article-workflow to run the full note article workflow from source draft to publish preparation."
+
+policy:
+  allow_implicit_invocation: true

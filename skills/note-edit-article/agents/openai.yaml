@@ -1,0 +1,7 @@
+interface:
+  display_name: "Note Article Edit"
+  short_description: "note原案を公開向け記事に編集"
+  default_prompt: "Use $note-edit-article to edit this source draft into a public note article."
+
+policy:
+  allow_implicit_invocation: true

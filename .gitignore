@@ -1,0 +1,26 @@
+# Article sources and generated outputs
+/noteEdit/inputs/
+/noteEdit/drafts/
+/noteEdit/prompts/
+/noteEdit/assets/
+/noteEdit/exports/
+/noteEdit/checklists/*
+!/noteEdit/checklists/publish_checklist.md
+
+# Browser profiles, local experiments, and caches
+.chrome-note-draft/
+.tmp/
+__pycache__/
+*.pyc
+*.log
+
+# Credentials and environment-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Note Draft Save"
+  short_description: "note下書き保存を安全に実行"
+  default_prompt: "Use $note-draft-save to save this prepared note article as a draft without publishing."
+
+policy:
+  allow_implicit_invocation: true

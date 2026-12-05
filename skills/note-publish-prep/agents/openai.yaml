@@ -1,0 +1,7 @@
+interface:
+  display_name: "Note Publish Prep"
+  short_description: "サムネとnote転記準備を作成"
+  default_prompt: "Use $note-publish-prep to prepare thumbnail prompts and transfer files for this note draft."
+
+policy:
+  allow_implicit_invocation: true

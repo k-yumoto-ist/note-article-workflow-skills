@@ -1,0 +1,7 @@
+interface:
+  display_name: "Note Thumbnail Share"
+  short_description: "作成済みサムネをチャットに表示"
+  default_prompt: "Use $note-thumbnail-share to paste the created note thumbnail image into the chat."
+
+policy:
+  allow_implicit_invocation: true
